@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://caddiebook.nskwh.de/sitemap.xml
